@@ -6,7 +6,7 @@ It aims at providing a simple software tool for analyzing underwater sound recor
 ***
 
 ## Current version
-5.13: release date 24-jan-2025
+**5.13**: release date 24-jan-2025
 
 ***
 
