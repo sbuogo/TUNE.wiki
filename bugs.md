@@ -1,0 +1,31 @@
+## Limitations
+
+Each time TUNE is launched, Matlab runtime starts in the background loading a number of libraries 
+which may take some time on PCs with limited memory or processor speed (see system requirements for
+recommended ones).
+
+A certain time delay - typically tens of seconds - is also found when 'Run' is issued for the first time, on PCs without
+accelerated graphics card. No further delay appears on repeated 'Run' within a session.
+
+Output file names contain creation time in HH:MM format. Files will be overwritten if multiple 'Run'
+are issued within one minute. To avoid loss of results, it is necessary to wait at least
+one minute between two runs on different files or setup. 
+Note that logfile is updated in append mode and always keeps track of every single run
+regardless of start time.
+
+Filtering waveforms may take quite some time when cutoff frequencies are very low or 
+for very long snapshots. User can only wait for 'Filtering' box to close, with no chance
+to stop processing other than shutting down TUNE entirely.
+
+## Known bugs
+
+Calibration file must contain numbers with point decimal separator. If a comma decimal separator
+is encountered it is treated as a field separator and data become garbled, leading to execution
+hangup instead of raising an error. This will be fixed in a further release.
+
+Most illegal options or parameter values raise an error and stop execution. There may still
+be some cases where an unusual combination of parameters or badly formed input data cause
+internal Matlab errors: these will cause silent execution hangup, in which case the only way
+is to quit program by clicking on icon on main window corner. Note however that in these cases
+an error description should appear in logfile, so its use is suggested for debugging.
+
