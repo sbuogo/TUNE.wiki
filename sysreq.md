@@ -2,14 +2,14 @@
 
 System requirements are the same as those for Matlab v. 9.5 (R2018b):
 
-### Operating systems:
+### Operating systems
 * Windows 10, 11
 * Windows 7 Service Pack 1
 * Windows Server 2016, 2012 R2, 2012
 	
 Note: Windows 8.1 not supported
 
-### Processors:
+### Processors
 Any Intel or AMD x86-64 processor, 4 cores and AVX2 support recommended
 
 ### Memory
