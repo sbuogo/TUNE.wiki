@@ -6,7 +6,8 @@ a Windows (R) standalone application requiring Matlab runtime v. 9.5 (R2018b).
 The recommended procedure is to use the installer file "TUNE***_Installer_web.exe" (*** = version number),
 which detects if Matlab runtime is present, and if necessary downloads it automatically
 from the web before installing TUNE. Options are given during installation for selecting
-target folders and desktop shortcut. A web connection is needed to use the installer.
+target folders and desktop shortcut. A web connection is required to use this installer:
+if needed, offline installation may still be done using a different installer (see below).
 
 As an alternative, installation may proceed in two steps: firstly, by freely downloading
 and installing Matlab runtime, then by copying and launching the plain executable file "TUNE.exe"
@@ -41,6 +42,8 @@ of MATLAB Runtime for R2018b from the following link on MathWorks website:
 Once the runtime is successfully installed, TUNE executable file may be copied to
 and launched from any folder. Note however that in this case no uninstall feature
 shall be available.
+
+## Offline installation
 
 As of v. 5.14, another option is offered to install TUNE on a PC with no available
 web connection using a totally standalone installer "TUNE***_Installer_runtime.exe" 
