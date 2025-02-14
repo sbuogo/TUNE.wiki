@@ -20,8 +20,8 @@ to stop processing by closing TUNE main window.
 ## Known bugs
 
 [Fixed in v. 5.14] Calibration file must contain numbers with point decimal separator. If a comma decimal separator
-is encountered it is treated as a field separator and data become garbled, leading to execution
-hangup instead of raising an error.
+is encountered, it is treated as a field separator and data become garbled. In older versions this caused
+execution hangup, while in current releases an error is raised to allow selecting a different file.
 
 Most illegal options or parameter values raise an error and stop execution. There may still
 be some cases where an unusual combination of parameters or badly formed input data cause
@@ -38,4 +38,9 @@ unpredictable behaviour. All this only affects output data display and not their
 Repeated run only refresh figures for currently selected SPL, PSD options: if one of them is deselected and
 run is issued again, the corresponding figure will still show previous plot, which may be
 confusing. It is advisable to manually close unwanted figures before repeating run using less options.
+
+Figures of newly selected SPL, PSD options on a repeated run with 'Free size & pos' option firstly appear
+with default size and position: the latter is screen center by default, which may be odd for certain 
+virtual screen arrangements extending over multiple displays. Anyway, afterwards any ill-positioned 
+figure may be moved and resized as needed.
 
