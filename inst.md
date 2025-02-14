@@ -43,7 +43,7 @@ Once the runtime is successfully installed, TUNE executable file may be copied t
 and launched from any folder. Note however that in this case no uninstall feature
 shall be available.
 
-## Offline installation
+### Offline installation
 
 As of v. 5.14, another option is offered to install TUNE on a PC with no available
 web connection using a totally standalone installer "TUNE***_Installer_runtime.exe" 
