@@ -4,3 +4,5 @@
 * [Installation](https://github.com/sbuogo/TUNE/wiki/inst)
 * [System requirements](https://github.com/sbuogo/TUNE/wiki/sysreq)
 * [Limitations and bugs](https://github.com/sbuogo/TUNE/wiki/bugs)
+* [Acknowledgments](https://github.com/sbuogo/TUNE/wiki/ack)
+
