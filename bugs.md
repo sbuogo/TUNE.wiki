@@ -19,9 +19,9 @@ to stop processing other than shutting down TUNE entirely.
 
 ## Known bugs
 
-Calibration file must contain numbers with point decimal separator. If a comma decimal separator
+[Fixed in v. 5.14] Calibration file must contain numbers with point decimal separator. If a comma decimal separator
 is encountered it is treated as a field separator and data become garbled, leading to execution
-hangup instead of raising an error. This will be fixed in a further release.
+hangup instead of raising an error.
 
 Most illegal options or parameter values raise an error and stop execution. There may still
 be some cases where an unusual combination of parameters or badly formed input data cause
