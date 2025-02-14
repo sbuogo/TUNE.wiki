@@ -29,3 +29,9 @@ internal Matlab errors: these will cause silent execution hangup, in which case 
 is to quit program by clicking on icon on main window corner. Note however that in these cases
 an error description should appear in logfile, so its use is suggested for debugging.
 
+When user clicks on one figure window during processing, it may happen that for some time this window
+'steals focus' so that current plot is drawn on that figure instead of the right one. To avoid this,
+it is advisable not to click on figures while processing is ongoing but only move or resize them 
+by their title bar or handles. Closing active figure windows during processing may also cause
+unpredictable behaviour. All this only affects output data display and not their processing or file save.
+
