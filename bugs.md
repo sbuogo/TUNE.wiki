@@ -14,8 +14,8 @@ Note that logfile is updated in append mode and always keeps track of every sing
 regardless of start time.
 
 Filtering waveforms may take quite some time when cutoff frequencies are very low or 
-for very long snapshots. User can only wait for 'Filtering' box to close, with no chance
-to stop processing other than shutting down TUNE entirely.
+for very long snapshots: if waiting time becomes excessive, the only chance is
+to stop processing by closing TUNE main window.
 
 ## Known bugs
 
