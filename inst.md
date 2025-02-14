@@ -42,6 +42,12 @@ Once the runtime is successfully installed, TUNE executable file may be copied t
 and launched from any folder. Note however that in this case no uninstall feature
 shall be available.
 
+As of v. 5.14, another option is offered to install TUNE on a PC with no available
+web connection using a totally standalone installer "TUNE***_Installer_runtime.exe" 
+(*** = version number) which includes the required runtime. This installer (large
+file, about 1 GB) may be copied to and launched from any folder on any PC meeting
+system requirements.
+
 ### Launching TUNE application
 
 TUNE is started as a normal Windows application by double-clicking on it.
