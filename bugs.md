@@ -35,3 +35,7 @@ it is advisable not to click on figures while processing is ongoing but only mov
 by their title bar or handles. Closing active figure windows during processing may also cause
 unpredictable behaviour. All this only affects output data display and not their processing or file save.
 
+Repeated run only refresh figures for currently selected SPL, PSD options: if one of them is deselected and
+run is issued again, the corresponding figure will still show previous plot, which may be
+confusing. It is advisable to manually close unwanted figures before repeating run using less options.
+
