@@ -26,7 +26,7 @@ execution hangup, while in current releases an error is raised to allow selectin
 Most illegal options or parameter values raise an error and stop execution. There may still
 be some cases where an unusual combination of parameters or badly formed input data cause
 internal Matlab errors: these will cause silent execution hangup, in which case the only way
-is to quit program by clicking on icon on main window corner. Note however that in these cases
+is to quit program by clicking on icon on main window titlebar. Note however that in these cases
 an error description should appear in logfile, so its use is suggested for debugging.
 
 When user clicks on one figure window during processing, it may happen that for some time this window
