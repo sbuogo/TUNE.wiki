@@ -8,7 +8,7 @@ Send comments to silvano.buogo@cnr.it
 ***
 
 ## Current version
-**6.01**: release date 02-apr-2025
+**6.11**: release date 03-oct-2025
 
 ***
 
