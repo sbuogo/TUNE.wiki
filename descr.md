@@ -6,7 +6,7 @@ TUNE operates on WAV audio files by extracting and sequentially processing time 
 
 For each snapshot, power spectrum is obtained using the Welch's modified periodogram method, and an average is computed over all snapshots. The resulting average spectrum is presented as sound pressure levels (SPL), either over full bandwidth (broadband) or averaged in decidecade bands (formerly one-third octave bands), or as full-bandwidth (broadband) power spectral density (PSD). User defines FFT parameters (n. of points, overlap, windowing) which have an effect on spectral frequency resolution and decidecade band limit precision.
 
-To obtain absolute pressure levels, a calibration file in text format is required with column-wise series of (frequency,sensitivity) pairs in standard units Hz, dB re 1 V/microPa (alternatively, the latter may be expressed as a scale factor in Pa). At least three values are required for arbitrary frequencies within a range at least partially containing the frequency range of interest: missing values are linearly interpolated or extrapolated assuming a constant value outside the specified range.
+To obtain absolute pressure levels, a calibration file in text format is required with column-wise series of (frequency, sensitivity) pairs in standard units Hz, dB re 1 V/microPa. Alternatively, sensitivity may be replaced by calibration factor in Pa. At least three values are required for arbitrary frequencies within a range at least partially containing the frequency range of interest: missing values are linearly interpolated or extrapolated assuming a constant value outside the specified range.
 
 Input data may be filtered before processing, either highpass, lowpass, or both (bandpass), with user-defined cut frequencies.
 
